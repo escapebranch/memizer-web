@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 100" fill="currentColor" role="img" aria-label="Memizer">
+  <rect width="26" height="100"/>
+  <rect x="84" width="26" height="100"/>
+  <polygon points="0,0 26,0 68,100 42,100"/>
+  <polygon points="110,0 84,0 42,100 68,100"/>
+  <rect x="120" y="74" width="26" height="26"/>
+</svg>

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Memizer — your memes, out of your gallery</title>
+  <meta name="description" content="Memizer is a private meme vault for Android. One library for photos, videos, GIFs and sounds, kept out of your camera roll.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Space+Grotesk:wght@500;600&family=Space+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Applies a saved light/dark choice before the first paint. -->
+  <script>
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+
+<!-- One copy of the mark; every <use href="#mark"> draws it in the current text colour. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 146 100">
+    <rect width="26" height="100"/>
+    <rect x="84" width="26" height="100"/>
+    <polygon points="0,0 26,0 68,100 42,100"/>
+    <polygon points="110,0 84,0 42,100 68,100"/>
+    <rect x="120" y="74" width="26" height="26"/>
+  </symbol>
+</svg>
+
+<header class="bar">
+  <div class="wrap bar-row">
+    <a class="brand" href="#top" aria-label="Memizer, back to top">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+      <a href="#developer">Developer</a>
+    </nav>
+    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch between light and dark">Dark</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="label">A private meme vault · Android</p>
+      <h1>Your memes,<br>out of your gallery.</h1>
+      <p class="lede">
+        One vault for every photo, video, GIF and sound. Tagged, searchable
+        and ready to send.
+      </p>
+      <div class="actions">
+        <a class="button button-solid" href="#download">Download for Android</a>
+        <span class="button button-ghost" aria-disabled="true">Source code <em>Soon</em></span>
+      </div>
+      <p class="fine">Free. No account. Everything stays on your device.</p>
+    </div>
+
+    <!-- A drawing of the app's Vault screen, not a screenshot. -->
+    <div class="phone" aria-hidden="true">
+      <div class="phone-screen">
+        <div class="app-bar">
+          <svg class="mark"><use href="#mark"/></svg>
+          <span class="app-bar-icons"><i class="icon-search"></i><i class="icon-menu"></i></span>
+        </div>
+        <div class="chips">
+          <span class="chip chip-on">All <b>48</b></span>
+          <span class="chip">Photos <b>31</b></span>
+          <span class="chip">Videos <b>9</b></span>
+          <span class="chip">Sounds <b>8</b></span>
+        </div>
+        <div class="tiles">
+          <span class="tile t1"></span>
+          <span class="tile t2"><b class="badge">GIF</b></span>
+          <span class="tile t3"></span>
+          <span class="tile t4"><b class="badge badge-play"></b></span>
+          <span class="tile t5"></span>
+          <span class="tile tile-sound"><i class="bars"></i>Bruh</span>
+          <span class="tile t6"></span>
+          <span class="tile t7"><b class="badge badge-play"></b></span>
+          <span class="tile t8"></span>
+          <span class="tile tile-sound"><i class="bars"></i>Vine boom</span>
+          <span class="tile t9"></span>
+          <span class="tile t10"><b class="badge">GIF</b></span>
+        </div>
+        <span class="fab"></span>
+        <div class="tabs">
+          <span class="tab tab-on">Vault</span>
+          <span class="tab">Tags</span>
+          <span class="tab">Sounds</span>
+          <span class="tab">Boards</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="wrap strip-row">
+      <p><span class="label">01</span>No account</p>
+      <p><span class="label">02</span>No cloud</p>
+      <p><span class="label">03</span>No ads</p>
+      <p><span class="label">04</span>No tracking</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="features">
+    <p class="label">Features</p>
+    <h2>Built to keep a collection in order.</h2>
+
+    <div class="grid">
+      <article class="cell">
+        <p class="label">Vault</p>
+        <h3>One library</h3>
+        <p>Photos, videos, GIFs and sound clips in a single vault, filtered by type.</p>
+      </article>
+      <article class="cell">
+        <p class="label">Gallery</p>
+        <h3>A clean camera roll</h3>
+        <p>Imports move into the vault and the originals leave your gallery. Optional.</p>
+      </article>
+      <article class="cell">
+        <p class="label">Tags</p>
+        <h3>Consistent tagging</h3>
+        <p>Every tag is listed with its count. Existing tags are suggested as you edit.</p>
+      </article>
+      <article class="cell">
+        <p class="label">Search</p>
+        <h3>Instant search</h3>
+        <p>Across titles and tags, vault-wide or within a single tag.</p>
+      </article>
+      <article class="cell">
+        <p class="label">Sounds</p>
+        <h3>Built-in soundboard</h3>
+        <p>Each audio clip becomes a pad. Tap to play, tap to stop.</p>
+      </article>
+      <article class="cell">
+        <p class="label">Boards</p>
+        <h3>Boards</h3>
+        <p>Named collections, with import directly into any board.</p>
+      </article>
+      <article class="cell">
+        <p class="label">Send</p>
+        <h3>One-tap sharing</h3>
+        <p>Share to any app, send to WhatsApp, or copy the media to the clipboard.</p>
+      </article>
+      <article class="cell">
+        <p class="label">Tidy</p>
+        <h3>Self-maintaining</h3>
+        <p>Detects exact duplicates, flags untagged items and reports storage by type.</p>
+      </article>
+      <article class="cell">
+        <p class="label">Backup</p>
+        <h3>Automatic backup</h3>
+        <p>One always-current backup file in a folder you choose. Restores on any device.</p>
+      </article>
+    </div>
+
+    <p class="fine">Plus swipe navigation, full-screen viewing, multi-select, and light and dark themes.</p>
+  </section>
+
+  <section class="section wrap" id="download">
+    <p class="label">Download</p>
+    <h2>Get Memizer.</h2>
+
+    <div class="download">
+      <div class="download-main">
+        <svg class="mark mark-large" aria-hidden="true"><use href="#mark"/></svg>
+        <!-- EDIT: version, size and date for each release. -->
+        <dl class="facts">
+          <div><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Platform</dt><dd>Android</dd></div>
+          <div><dt>Price</dt><dd>Free</dd></div>
+        </dl>
+        <!-- EDIT: point this at the released file. -->
+        <a class="button button-solid" href="downloads/memizer.apk" download>Download APK</a>
+        <p class="fine">Not yet on Google Play. iOS is not supported.</p>
+      </div>
+
+      <ol class="steps">
+        <li>
+          <span class="label">Step 1</span>
+          <p>Download the APK on your Android device and open it.</p>
+        </li>
+        <li>
+          <span class="label">Step 2</span>
+          <p>Allow your browser to install apps when Android asks. This is standard for apps distributed outside Google Play.</p>
+        </li>
+        <li>
+          <span class="label">Step 3</span>
+          <p>Open Memizer and import. Later versions install over the current one, and your vault is preserved.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section wrap" id="developer">
+    <p class="label">Developer</p>
+    <h2>Behind Memizer.</h2>
+
+    <!-- EDIT: everything in this block is a placeholder. -->
+    <div class="developer">
+      <div class="avatar" aria-hidden="true">
+        <img src="https://avatars.githubusercontent.com/u/97647867" alt="ME">
+      </div>
+      <div class="developer-copy">
+        <h3>Alien501</h3>
+        <!-- <p class="label">Role · Location</p> -->
+        <p class="label why">Why I built it</p>
+        <blockquote class="quote">I didn’t want my gallery to look like a meme database.</blockquote>
+        <ul class="links">
+          <li><a href="https://github.com/Alien501">GitHub</a></li>
+          <!-- <li><a href="#">X / Twitter</a></li> -->
+          <li><a href="mailto:cvignesh404@gmail.com">cvignesh404@gmail.com</a></li>
+        </ul>
+      </div>
+      <div class="source">
+        <p class="label">Source code</p>
+        <h3>Soon</h3>
+        <p>The repository is private for now and will open once the app is stable.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+    <p class="label">© <span id="year">2026</span> Memizer</p>
+    <a class="label" href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var toggle = document.getElementById('theme-toggle');
+    var system = window.matchMedia('(prefers-color-scheme: dark)');
+
+    function isDark() {
+      return root.dataset.theme ? root.dataset.theme === 'dark' : system.matches;
+    }
+    // The button names the theme it switches to.
+    function label() { toggle.textContent = isDark() ? 'Light' : 'Dark'; }
+
+    toggle.addEventListener('click', function () {
+      root.dataset.theme = isDark() ? 'light' : 'dark';
+      try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+      label();
+    });
+    system.addEventListener('change', label);
+    label();
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  })();
+</script>
+</body>
+</html>
