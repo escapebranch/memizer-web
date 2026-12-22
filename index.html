@@ -3,26 +3,163 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Memizer — your memes, out of your gallery</title>
-  <meta name="description" content="Memizer is a private meme vault for Android. One library for photos, videos, GIFs and sounds, kept out of your camera roll.">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Space+Grotesk:wght@500;600&family=Space+Mono:wght@400;700&display=swap">
+  <!-- ── Search and sharing ──────────────────────────────────────────────
+       The title and description are what a search result shows. Keep the
+       title under about 60 characters and the description under about 155.
+       When the site moves, change every memizer.alien501.in on this page,
+       and in privacy.html, 404.html, robots.txt and sitemap.xml. -->
+  <title>Memizer: a private meme vault for Android</title>
+  <meta name="description" content="Memizer keeps your memes out of your gallery. One private vault for photos, videos, GIFs and sounds: tagged, searchable and ready to send. Free for Android.">
+  <link rel="canonical" href="https://memizer.alien501.in/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="EscapeBranch">
+  <meta name="application-name" content="Memizer">
+
+  <!-- Link previews: WhatsApp, Telegram, Slack, Facebook, LinkedIn… -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Memizer">
+  <meta property="og:title" content="Memizer: your memes, out of your gallery">
+  <meta property="og:description" content="One private vault for photos, videos, GIFs and sounds. Tagged, searchable and ready to send. Free for Android.">
+  <meta property="og:url" content="https://memizer.alien501.in/">
+  <meta property="og:image" content="https://memizer.alien501.in/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Memizer. Your memes, out of your gallery.">
+  <meta property="og:locale" content="en">
+  <!-- …and X. -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Memizer: your memes, out of your gallery">
+  <meta name="twitter:description" content="One private vault for photos, videos, GIFs and sounds. Tagged, searchable and ready to send. Free for Android.">
+  <meta name="twitter:image" content="https://memizer.alien501.in/assets/og.png">
+  <meta name="twitter:image:alt" content="Memizer. Your memes, out of your gallery.">
+
+  <!-- ── Icons and browser chrome ────────────────────────────────────── -->
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- ── Fonts and styles ────────────────────────────────────────────── -->
+  <link rel="preload" href="assets/fonts/UncutSans-Variable.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="styles.css">
 
-  <!-- Applies a saved light/dark choice before the first paint. -->
+  <!-- Applies a saved light choice before the first paint (dark is the
+       default), and tells the stylesheet that scripts run (see "Reveal" in
+       styles.css). -->
   <script>
+    document.documentElement.classList.add('js');
     try {
       var saved = localStorage.getItem('theme');
       if (saved) document.documentElement.dataset.theme = saved;
     } catch (e) {}
   </script>
+
+  <!-- ── Structured data ─────────────────────────────────────────────────
+       Tells search engines this page is about an app, and what its facts
+       are. RELEASE: softwareVersion changes with each release. The questions below must stay word for word the same as
+       the visible FAQ section. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://memizer.alien501.in/#website",
+        "url": "https://memizer.alien501.in/",
+        "name": "Memizer",
+        "description": "A private meme vault for Android.",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://memizer.alien501.in/#app",
+        "name": "Memizer",
+        "url": "https://memizer.alien501.in/",
+        "description": "A private meme vault for Android. One library for photos, videos, GIFs and sounds, kept out of your gallery: tagged, searchable and ready to send.",
+        "image": "https://memizer.alien501.in/assets/icon-512.png",
+        "operatingSystem": "Android 7.0 or later",
+        "applicationCategory": "MultimediaApplication",
+        "softwareVersion": "1.0.4",
+        "downloadUrl": "https://github.com/escapebranch/memizer/releases/latest",
+        "screenshot": "https://memizer.alien501.in/assets/screens/vault-dark.png",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "featureList": [
+          "One vault for photos, videos, GIFs and sounds",
+          "Tags, boards and instant search",
+          "Built-in soundboard",
+          "Sharing to any app, WhatsApp or the clipboard",
+          "Automatic backup to a folder you choose",
+          "Exact duplicate detection",
+          "No account, no ads, no tracking"
+        ],
+        "author": {
+          "@type": "Person",
+          "name": "Alien501",
+          "url": "https://github.com/Alien501"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "EscapeBranch",
+          "url": "https://github.com/escapebranch"
+        },
+        "sameAs": "https://github.com/escapebranch/memizer"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://memizer.alien501.in/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Memizer free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Memizer is free, with no ads, no account and nothing to buy inside it." }
+          },
+          {
+            "@type": "Question",
+            "name": "Where are my memes stored?",
+            "acceptedAnswer": { "@type": "Answer", "text": "On your phone, in Memizer's private storage, where the gallery and other apps cannot see them. Nothing is uploaded: Memizer has no server and no account." }
+          },
+          {
+            "@type": "Question",
+            "name": "Will it delete photos from my gallery?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Only the ones you import, only if you leave that setting on, and only after each copy is safely in the vault. Android asks you to confirm. Turn the setting off and originals stay where they are." }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I uninstall the app or change phones?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Uninstalling removes the vault along with the app, so turn on automatic backup first. It keeps one current backup file in a folder you choose, on the phone or a cloud drive, and that file restores on any Android phone." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get my memes back out?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Move one meme or a whole selection back to the gallery or into any folder, at any time." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Memizer on Google Play?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Not yet. For now Memizer is distributed as an APK from its GitHub releases, which is why Android asks you to allow the installation." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I update?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Open Settings in the app and tap Check for updates. A newer version installs over the current one and your vault is kept." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there an iPhone version?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Memizer is for Android 7.0 and later." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
+
+<a class="skip" href="#main">Skip to content</a>
 
 <!-- One copy of the mark; every <use href="#mark"> draws it in the current text colour. -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -39,169 +176,272 @@
   <div class="wrap bar-row">
     <a class="brand" href="#top" aria-label="Memizer, back to top">
       <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="wordmark">Memizer</span>
     </a>
     <nav class="nav" aria-label="Sections">
       <a href="#features">Features</a>
-      <a href="#download">Download</a>
-      <a href="#developer">Developer</a>
+      <a href="#screens">Screens</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
     </nav>
-    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch between light and dark">Dark</button>
+    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch between light and dark">Light</button>
+    <a class="button button-solid button-small" href="#download">Download</a>
   </div>
 </header>
 
-<main id="top">
+<main id="main">
 
-  <section class="hero wrap">
+  <!-- ── Hero ──────────────────────────────────────────────────────────── -->
+  <section class="hero wrap" id="top">
     <div class="hero-copy">
-      <p class="label">A private meme vault · Android</p>
-      <h1>Your memes,<br>out of your gallery.</h1>
+      <p class="chip"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg>For Android</p>
+      <h1>Memizer.<span>Your memes,<br>out of your gallery.</span></h1>
       <p class="lede">
-        One vault for every photo, video, GIF and sound. Tagged, searchable
-        and ready to send.
+        One private vault for every photo, video, GIF and sound. Tagged,
+        searchable and ready to send, while your camera roll goes back to
+        being yours.
       </p>
       <div class="actions">
-        <a class="button button-solid" href="#download">Download for Android</a>
-        <span class="button button-ghost" aria-disabled="true">Source code <em>Soon</em></span>
+        <a class="button button-solid" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Download for Android</a>
+        <a class="button button-outline" href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.22 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38C13.71 14.53 16 11.54 16 8c0-4.42-3.58-8-8-8z"/></svg>View source</a>
       </div>
-      <p class="fine">Free. No account. Everything stays on your device.</p>
+      <ul class="stats">
+        <li><b>0</b><span>Accounts</span></li>
+        <li><b>Offline</b><span>By design</span></li>
+        <li><b>4-in-1</b><span>Photo · video · GIF · sound</span></li>
+        <li><b>Free</b><span>No ads</span></li>
+      </ul>
     </div>
 
-    <!-- A drawing of the app's Vault screen, not a screenshot. -->
-    <div class="phone" aria-hidden="true">
-      <div class="phone-screen">
-        <div class="app-bar">
-          <svg class="mark"><use href="#mark"/></svg>
-          <span class="app-bar-icons"><i class="icon-search"></i><i class="icon-menu"></i></span>
-        </div>
-        <div class="chips">
-          <span class="chip chip-on">All <b>48</b></span>
-          <span class="chip">Photos <b>31</b></span>
-          <span class="chip">Videos <b>9</b></span>
-          <span class="chip">Sounds <b>8</b></span>
-        </div>
-        <div class="tiles">
-          <span class="tile t1"></span>
-          <span class="tile t2"><b class="badge">GIF</b></span>
-          <span class="tile t3"></span>
-          <span class="tile t4"><b class="badge badge-play"></b></span>
-          <span class="tile t5"></span>
-          <span class="tile tile-sound"><i class="bars"></i>Bruh</span>
-          <span class="tile t6"></span>
-          <span class="tile t7"><b class="badge badge-play"></b></span>
-          <span class="tile t8"></span>
-          <span class="tile tile-sound"><i class="bars"></i>Vine boom</span>
-          <span class="tile t9"></span>
-          <span class="tile t10"><b class="badge">GIF</b></span>
-        </div>
-        <span class="fab"></span>
-        <div class="tabs">
-          <span class="tab tab-on">Vault</span>
-          <span class="tab">Tags</span>
-          <span class="tab">Sounds</span>
-          <span class="tab">Boards</span>
-        </div>
-      </div>
+    <!-- Real screenshots, drawn from the app by its screenshot generator
+         (tool/screenshots in the app's repository). -->
+    <div class="hero-phones">
+      <div class="phone"><img src="assets/screens/vault-dark.png" alt="Memizer's Vault in dark mode: a grid of memes with filters for photos, videos and sounds." width="600" height="1300"></div>
+      <div class="phone"><img src="assets/screens/sounds-light.png" alt="Memizer's soundboard in light mode." width="600" height="1300"></div>
     </div>
   </section>
 
-  <section class="strip">
-    <div class="wrap strip-row">
-      <p><span class="label">01</span>No account</p>
-      <p><span class="label">02</span>No cloud</p>
-      <p><span class="label">03</span>No ads</p>
-      <p><span class="label">04</span>No tracking</p>
-    </div>
-  </section>
-
+  <!-- ── Features ──────────────────────────────────────────────────────── -->
   <section class="section wrap" id="features">
-    <p class="label">Features</p>
+    <p class="label eyebrow">What it does</p>
     <h2>Built to keep a collection in order.</h2>
+    <p class="intro">
+      Everything a meme collection needs, and nothing a photo gallery was
+      ever going to give it.
+    </p>
 
-    <div class="grid">
-      <article class="cell">
+    <div class="grid reveal">
+      <article class="card">
         <p class="label">Vault</p>
         <h3>One library</h3>
         <p>Photos, videos, GIFs and sound clips in a single vault, filtered by type.</p>
       </article>
-      <article class="cell">
+      <article class="card">
         <p class="label">Gallery</p>
         <h3>A clean camera roll</h3>
         <p>Imports move into the vault and the originals leave your gallery. Optional.</p>
       </article>
-      <article class="cell">
+      <article class="card">
         <p class="label">Tags</p>
         <h3>Consistent tagging</h3>
         <p>Every tag is listed with its count. Existing tags are suggested as you edit.</p>
       </article>
-      <article class="cell">
+      <article class="card">
         <p class="label">Search</p>
         <h3>Instant search</h3>
         <p>Across titles and tags, vault-wide or within a single tag.</p>
       </article>
-      <article class="cell">
+      <article class="card">
         <p class="label">Sounds</p>
         <h3>Built-in soundboard</h3>
         <p>Each audio clip becomes a pad. Tap to play, tap to stop.</p>
       </article>
-      <article class="cell">
+      <article class="card">
         <p class="label">Boards</p>
         <h3>Boards</h3>
-        <p>Named collections, with import directly into any board.</p>
+        <p>Named collections. A meme can sit on several, and you can import straight into one.</p>
       </article>
-      <article class="cell">
+      <article class="card">
         <p class="label">Send</p>
         <h3>One-tap sharing</h3>
-        <p>Share to any app, send to WhatsApp, or copy the media to the clipboard.</p>
+        <p>Share to any app, send to WhatsApp, or copy a picture to the clipboard.</p>
       </article>
-      <article class="cell">
+      <article class="card">
+        <p class="label">Titles</p>
+        <h3>Reads the caption</h3>
+        <p>Fills in a picture's title from the text on it. Recognised on your phone, never uploaded.</p>
+      </article>
+      <article class="card">
+        <p class="label">Lend</p>
+        <h3>Five minutes in the gallery</h3>
+        <p>For apps that only attach from the gallery: a copy appears there, then removes itself.</p>
+      </article>
+      <article class="card">
         <p class="label">Tidy</p>
         <h3>Self-maintaining</h3>
         <p>Detects exact duplicates, flags untagged items and reports storage by type.</p>
       </article>
-      <article class="cell">
+      <article class="card">
         <p class="label">Backup</p>
         <h3>Automatic backup</h3>
-        <p>One always-current backup file in a folder you choose. Restores on any device.</p>
+        <p>One always-current backup file in a folder you choose. Restores on any Android phone.</p>
+      </article>
+      <article class="card">
+        <p class="label">Leave</p>
+        <h3>No lock-in</h3>
+        <p>Move one meme or a whole selection back to the gallery or any folder, whenever you like.</p>
       </article>
     </div>
 
-    <p class="fine">Plus swipe navigation, full-screen viewing, multi-select, and light and dark themes.</p>
+    <p class="fine">Plus swipe navigation, full-screen viewing with pinch to zoom, multi-select, and light and dark themes.</p>
   </section>
 
+  <!-- ── Screens ───────────────────────────────────────────────────────── -->
+  <section class="section" id="screens">
+    <div class="wrap">
+      <p class="label eyebrow">The interface</p>
+      <h2>Quiet, so the memes do the talking.</h2>
+      <p class="intro">Black, white and grey, in light and dark. The only colour on screen is your collection.</p>
+    </div>
+
+    <div class="screens reveal" tabindex="0" role="group" aria-label="Screenshots of Memizer">
+      <figure>
+        <div class="phone"><img src="assets/screens/vault-dark.png" alt="The Vault: a grid of memes with filters for photos, videos and sounds." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <figcaption class="label">Vault</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="assets/screens/meme-light.png" alt="A meme opened: the picture, its title and tags, and buttons to share, send to WhatsApp or copy." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <figcaption class="label">One meme</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="assets/screens/sounds-dark.png" alt="The Sounds tab: a soundboard of pads, one of them playing." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <figcaption class="label">Soundboard</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="assets/screens/search-light.png" alt="Search results for the word work." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <figcaption class="label">Search</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="assets/screens/tags-dark.png" alt="The Tags tab: every tag with the number of memes that carry it." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <figcaption class="label">Tags</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="assets/screens/boards-light.png" alt="The Boards tab: named collections with their meme counts." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <figcaption class="label">Boards</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="assets/screens/settings-dark.png" alt="Settings: appearance, import, backup, storage and updates." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <figcaption class="label">Settings</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ── How it works ──────────────────────────────────────────────────── -->
+  <section class="section wrap" id="how">
+    <p class="label eyebrow">How it works</p>
+    <h2>Three steps, then it stays tidy.</h2>
+
+    <ol class="how reveal">
+      <li class="card">
+        <span class="how-number" aria-hidden="true">01</span>
+        <h3>Import</h3>
+        <p>Pick photos and videos from your gallery, or sounds and anything else from your files. They move into the vault.</p>
+      </li>
+      <li class="card">
+        <span class="how-number" aria-hidden="true">02</span>
+        <h3>Organise</h3>
+        <p>Give a meme a title, a few tags, a board. Memizer suggests the tags you already use, so they stay consistent.</p>
+      </li>
+      <li class="card">
+        <span class="how-number" aria-hidden="true">03</span>
+        <h3>Send</h3>
+        <p>Search, tap, share. The right meme is a few keystrokes away, not forty swipes into your camera roll.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ── Privacy ───────────────────────────────────────────────────────── -->
+  <section class="section wrap" id="privacy">
+    <p class="label eyebrow">Privacy</p>
+    <h2>Private by construction.</h2>
+
+    <div class="trust reveal">
+      <article class="card">
+        <span class="ghost" aria-hidden="true">0</span>
+        <h3>No server to send to</h3>
+        <p>Memizer has no backend and no account. There is nowhere for your memes to go but your own phone.</p>
+        <p class="figure"><b>0</b><span class="label">Servers · trackers · ads</span></p>
+      </article>
+      <article class="card">
+        <span class="ghost" aria-hidden="true">100%</span>
+        <h3>Everything on the device</h3>
+        <p>The vault, the search, even reading text off a picture: all of it runs on your phone and works offline.</p>
+        <p class="figure"><b>100%</b><span class="label">On your phone</span></p>
+      </article>
+    </div>
+
+    <ul class="facts-list reveal">
+      <li class="card">
+        <h3>Stored on your phone</h3>
+        <p>The vault sits in the app's private storage, out of reach of the gallery and other apps.</p>
+      </li>
+      <li class="card">
+        <h3>No account, no analytics</h3>
+        <p>Nothing to sign up for, no ads, and no tracking code in the app.</p>
+      </li>
+      <li class="card">
+        <h3>Backups you hold</h3>
+        <p>A backup is one zip file in a folder you pick. Memizer never sees it.</p>
+      </li>
+      <li class="card">
+        <h3>Permissions when needed</h3>
+        <p>Photo access is asked for only to clear originals from the gallery. Refuse it and everything else still works.</p>
+      </li>
+    </ul>
+
+    <a class="text-link" href="privacy.html">Read the privacy policy</a>
+  </section>
+
+  <!-- ── Download ──────────────────────────────────────────────────────────
+       The links point at the newest GitHub release, whatever its number,
+       so they never need editing. RELEASE: change the version shown here,
+       the one in the structured data in <head>, and version.json (which
+       the app's "Check for updates" reads). -->
   <section class="section wrap" id="download">
-    <p class="label">Download</p>
+    <p class="label eyebrow">Download</p>
     <h2>Get Memizer.</h2>
 
-    <div class="download">
-      <div class="download-main">
+    <div class="download reveal">
+      <div class="card download-main">
         <svg class="mark mark-large" aria-hidden="true"><use href="#mark"/></svg>
-        <!-- EDIT: version, size and date for each release. -->
         <dl class="facts">
-          <div><dt>Version</dt><dd>1.0.3+1</dd></div>
-          <div><dt>Platform</dt><dd>Android</dd></div>
+          <div><dt>Version</dt><dd>1.0.4</dd></div>
+          <div><dt>Requires</dt><dd>Android 7.0+</dd></div>
           <div><dt>Price</dt><dd>Free</dd></div>
         </dl>
-        <!-- EDIT: point this at the released file. -->
-        <a class="button button-solid" href="https://shareallfiles.net/yNhfuV" target="_">Download APK</a>
-        <p class="fine">Not yet on Google Play. iOS is not supported.</p>
-        <h2 class="fine" id="alt-downloads">Other CPU architectures</h2>
+        <a class="button button-solid" href="https://github.com/escapebranch/memizer/releases/latest/download/Memizer_universal.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Download APK</a>
+        <p class="fine">The universal build, for any supported phone. Not yet on Google Play; iOS is not supported.</p>
+
+        <h3 class="label" id="alt-downloads">Smaller downloads, by processor</h3>
         <ul class="alt-downloads" aria-labelledby="alt-downloads">
-          <li><a href="https://shareallfiles.net/dC8OzT" target="_">arm64-v8a <span class="fine">(64-bit ARM)</span></a></li>
-          <li><a href="https://shareallfiles.net/3EzmM4" target="_">armeabi-v7a <span class="fine">(32-bit ARM)</span></a></li>
-          <li><a href="https://shareallfiles.net/gRAm_u" target="_">x86_64 <span class="fine">(emulators, Chromebooks)</span></a></li>
+          <li><a href="https://github.com/escapebranch/memizer/releases/latest/download/Memizer_arm64-v8a.apk">arm64-v8a</a> <span class="fine">most current phones</span></li>
+          <li><a href="https://github.com/escapebranch/memizer/releases/latest/download/Memizer_armeabi-v7a.apk">armeabi-v7a</a> <span class="fine">older 32-bit phones</span></li>
+          <li><a href="https://github.com/escapebranch/memizer/releases/latest/download/Memizer_x86_64.apk">x86_64</a> <span class="fine">emulators, Chromebooks</span></li>
         </ul>
+        <a class="text-link" href="https://github.com/escapebranch/memizer/releases" target="_blank" rel="noopener">All releases and checksums</a>
       </div>
 
       <ol class="steps">
-        <li>
+        <li class="card">
           <span class="label">Step 1</span>
-          <p>Download the APK on your Android device and open it.</p>
+          <p>Download the APK on your Android phone and open it.</p>
         </li>
-        <li>
+        <li class="card">
           <span class="label">Step 2</span>
           <p>Allow your browser to install apps when Android asks. This is standard for apps distributed outside Google Play.</p>
         </li>
-        <li>
+        <li class="card">
           <span class="label">Step 3</span>
           <p>Open Memizer and import. Later versions install over the current one, and your vault is preserved.</p>
         </li>
@@ -209,30 +449,83 @@
     </div>
   </section>
 
+  <!-- ── FAQ ───────────────────────────────────────────────────────────────
+       Keep these in step with the FAQPage structured data in <head>. -->
+  <section class="section wrap" id="faq">
+    <p class="label eyebrow">FAQ</p>
+    <h2>Questions, answered.</h2>
+
+    <div class="faq reveal">
+      <details>
+        <summary>Is Memizer free?</summary>
+        <p>Yes. Memizer is free, with no ads, no account and nothing to buy inside it.</p>
+      </details>
+      <details>
+        <summary>Where are my memes stored?</summary>
+        <p>On your phone, in Memizer's private storage, where the gallery and other apps cannot see them. Nothing is uploaded: Memizer has no server and no account.</p>
+      </details>
+      <details>
+        <summary>Will it delete photos from my gallery?</summary>
+        <p>Only the ones you import, only if you leave that setting on, and only after each copy is safely in the vault. Android asks you to confirm. Turn the setting off and originals stay where they are.</p>
+      </details>
+      <details>
+        <summary>What happens if I uninstall the app or change phones?</summary>
+        <p>Uninstalling removes the vault along with the app, so turn on automatic backup first. It keeps one current backup file in a folder you choose, on the phone or a cloud drive, and that file restores on any Android phone.</p>
+      </details>
+      <details>
+        <summary>Can I get my memes back out?</summary>
+        <p>Yes. Move one meme or a whole selection back to the gallery or into any folder, at any time.</p>
+      </details>
+      <details>
+        <summary>Is Memizer on Google Play?</summary>
+        <p>Not yet. For now Memizer is distributed as an APK from its GitHub releases, which is why Android asks you to allow the installation.</p>
+      </details>
+      <details>
+        <summary>How do I update?</summary>
+        <p>Open Settings in the app and tap Check for updates. A newer version installs over the current one and your vault is kept.</p>
+      </details>
+      <details>
+        <summary>Is there an iPhone version?</summary>
+        <p>No. Memizer is for Android 7.0 and later.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ── Developer ─────────────────────────────────────────────────────── -->
   <section class="section wrap" id="developer">
-    <p class="label">Developer</p>
+    <p class="label eyebrow">Developer</p>
     <h2>Behind Memizer.</h2>
 
-    <!-- EDIT: everything in this block is a placeholder. -->
-    <div class="developer">
-      <div class="avatar" aria-hidden="true">
-        <img src="https://avatars.githubusercontent.com/u/97647867" alt="ME">
+    <div class="card developer reveal">
+      <div class="avatar">
+        <img src="https://avatars.githubusercontent.com/u/97647867?s=176" alt="" width="88" height="88" loading="lazy" decoding="async">
       </div>
       <div class="developer-copy">
         <h3>Alien501</h3>
-        <!-- <p class="label">Role · Location</p> -->
         <p class="label why">Why I built it</p>
         <blockquote class="quote">I don’t want my gallery to look like a meme database.</blockquote>
         <ul class="links">
-          <li><a target="_" href="https://github.com/Alien501">GitHub</a></li>
-          <!-- <li><a href="#">X / Twitter</a></li> -->
-          <li><a href="mailto:cvignesh404@gmail.com">cvignesh404@gmail.com</a></li>
+          <li><a href="https://github.com/Alien501" target="_blank" rel="noopener me">GitHub</a></li>
+          <li><a href="mailto:cvignesh404@gmail.com?subject=Memizer">Send feedback</a></li>
         </ul>
       </div>
       <div class="source">
-        <p class="label">Source code</p>
-        <h3>Soon</h3>
-        <p>The repository is private for now and will open once the app is stable.</p>
+        <p class="label">An EscapeBranch project</p>
+        <h3>Source on GitHub</h3>
+        <p>Read the code, report a bug, or build it yourself.</p>
+        <a class="text-link" href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">escapebranch/memizer</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Closing call to action ────────────────────────────────────────── -->
+  <section class="closing">
+    <div class="closing-card reveal">
+      <h2>Give your gallery back to your photos.</h2>
+      <p>Memizer is free, private and takes a minute to set up.</p>
+      <div class="actions">
+        <a class="button button-solid" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Download for Android</a>
+        <a class="button button-outline" href="https://github.com/escapebranch/memizer/releases/latest" target="_blank" rel="noopener">Latest release</a>
       </div>
     </div>
   </section>
@@ -241,34 +534,20 @@
 
 <footer class="footer">
   <div class="wrap footer-row">
-    <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
-    <p class="label">© <span id="year">2026</span> Memizer</p>
-    <a class="label" href="#top">Back to top</a>
+    <a class="brand" href="#top" aria-label="Memizer, back to top">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+    </a>
+    <p class="label">© <span id="year">2026</span> Memizer · <a href="https://github.com/escapebranch" target="_blank" rel="noopener">EscapeBranch</a></p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a class="label" href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
+      <a class="label" href="https://github.com/escapebranch/memizer/releases" target="_blank" rel="noopener">Releases</a>
+      <a class="label" href="https://github.com/escapebranch/memizer/issues" target="_blank" rel="noopener">Issues</a>
+      <a class="label" href="privacy.html">Privacy</a>
+      <a class="label" href="mailto:cvignesh404@gmail.com?subject=Memizer">Contact</a>
+    </nav>
   </div>
 </footer>
 
-<script>
-  (function () {
-    var root = document.documentElement;
-    var toggle = document.getElementById('theme-toggle');
-    var system = window.matchMedia('(prefers-color-scheme: dark)');
-
-    function isDark() {
-      return root.dataset.theme ? root.dataset.theme === 'dark' : system.matches;
-    }
-    // The button names the theme it switches to.
-    function label() { toggle.textContent = isDark() ? 'Light' : 'Dark'; }
-
-    toggle.addEventListener('click', function () {
-      root.dataset.theme = isDark() ? 'light' : 'dark';
-      try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
-      label();
-    });
-    system.addEventListener('change', label);
-    label();
-
-    document.getElementById('year').textContent = new Date().getFullYear();
-  })();
-</script>
+<script src="script.js" defer></script>
 </body>
 </html>

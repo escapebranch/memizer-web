@@ -1,1 +1,4 @@
+# Release binaries are large; publish them as release assets instead.
 *.apk
+
+.DS_Store

@@ -1,0 +1,6 @@
+# Everything on this site may be crawled, except the APK files themselves.
+User-agent: *
+Allow: /
+Disallow: /downloads/
+
+Sitemap: https://memizer.alien501.in/sitemap.xml
