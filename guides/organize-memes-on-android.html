@@ -1,0 +1,200 @@
+<!doctype html>
+<!-- Made by tools/build_guides.py from content/guides/. Edit that instead. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to organize memes on Android</title>
+  <meta name="description" content="Hundreds of saved memes and never the right one? How to organize memes on Android with tags, folders and search, by hand or with a free app.">
+  <link rel="canonical" href="https://memizer.alien501.in/guides/organize-memes-on-android.html">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Memizer">
+  <meta property="og:title" content="How to organize memes on Android">
+  <meta property="og:description" content="Hundreds of saved memes and never the right one? How to organize memes on Android with tags, folders and search, by hand or with a free app.">
+  <meta property="og:url" content="https://memizer.alien501.in/guides/organize-memes-on-android.html">
+  <meta property="og:image" content="https://memizer.alien501.in/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preload" href="/assets/fonts/UncutSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+
+  <!-- Applies a saved light/dark choice before the first paint. -->
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to organize your memes on Android, so you can find them",
+      "description": "Hundreds of saved memes and never the right one? How to organize memes on Android with tags, folders and search, by hand or with a free app.",
+      "image": "https://memizer.alien501.in/assets/screens/search-light.webp",
+      "dateModified": "2026-12-23",
+      "datePublished": "2026-12-23",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://memizer.alien501.in/guides/organize-memes-on-android.html",
+      "author": {
+        "@type": "Person",
+        "name": "Alien501",
+        "url": "https://github.com/Alien501"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "EscapeBranch",
+        "url": "https://github.com/escapebranch"
+      },
+      "about": {
+        "@id": "https://memizer.alien501.in/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Memizer",
+          "item": "https://memizer.alien501.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://memizer.alien501.in/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to organize memes on Android",
+          "item": "https://memizer.alien501.in/guides/organize-memes-on-android.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 146 100">
+    <rect width="26" height="100"/>
+    <rect x="84" width="26" height="100"/>
+    <polygon points="0,0 26,0 68,100 42,100"/>
+    <polygon points="110,0 84,0 42,100 68,100"/>
+    <rect x="120" y="74" width="26" height="26"/>
+  </symbol>
+</svg>
+
+<header class="bar">
+  <div class="wrap bar-row">
+    <a class="brand" href="/" aria-label="Memizer, home">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="wordmark">Memizer</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="/#features">Features</a>
+      <a href="/#screens">Screens</a>
+      <a href="/#privacy">Privacy</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#faq">FAQ</a>
+      <a href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch between light and dark">Light</button>
+    <a class="button button-solid button-small" href="/#download">Download</a>
+  </div>
+</header>
+
+<main class="page wrap" id="main">
+  <p class="label"><a href="/guides/">Guides</a></p>
+  <h1 class="guide-title">How to organize your memes on Android, so you can find them</h1>
+
+  <div class="guide-layout">
+    <article class="prose">
+    <p>You know you saved it. You remember the face, the caption, even who sent it. And you are still scrolling when the joke has passed. This is a sorting problem, and it can be fixed.</p>
+    <h2>Why a gallery is bad at memes</h2>
+    <p>A gallery sorts by <strong>date</strong>. That is right for photos, because you remember when a holiday was. Nobody remembers when they saved a meme. You remember what it is <strong>for</strong>: a reaction, a work joke, something for one particular friend.</p>
+    <p>So a system for memes needs three things: a way to say what each one is for, a way to search it, and somewhere to keep them apart from your photos.</p>
+    <h2>Using only what your phone has</h2>
+    <p>You can get some of the way with albums:</p>
+    <ol>
+      <li>Make an album called <em>Memes</em> in your gallery app and move them there.</li>
+      <li>Make a few more by purpose: <em>Reactions</em>, <em>Work</em>, <em>Family safe</em>.</li>
+      <li>Rename the files you use most, so your file manager can find them.</li>
+    </ol>
+    <p>It works for a few dozen. It strains after that, because a file can only be in one folder, and the good ones belong in three.</p>
+    <h2>Using a meme organizer</h2>
+    <p><a href="/">Memizer</a> is a free Android app made for this one job.</p>
+    <ul>
+      <li><strong>Tags.</strong> Give a meme as many as you like. It suggests the ones you already use, so you do not end up with <em>cat</em>, <em>cats</em> and <em>kitty</em>.</li>
+      <li><strong>Search</strong> across titles and tags, as you type.</li>
+      <li><strong>Titles from the picture.</strong> It can read the caption off a meme and use it as the title, on the phone.</li>
+      <li><strong>Boards</strong> for groups that belong together. A meme can sit on several.</li>
+      <li><strong>Duplicates</strong> found for you, since everyone sends the same one.</li>
+    </ul>
+    <h2>A system that lasts</h2>
+    <ul>
+      <li><strong>Tag by use, not by content.</strong> <em>Reply to boss</em> finds more than <em>man at desk</em>.</li>
+      <li><strong>Use few tags.</strong> Ten good ones beat a hundred.</li>
+      <li><strong>Tag as they come in.</strong> Two seconds now, or an evening later. The Vault lists what is still untagged.</li>
+      <li><strong>Let the collecting be automatic.</strong> <a href="/guides/save-memes-automatically.html">Auto-import</a> brings new downloads in by itself.</li>
+    </ul>
+      <div class="actions">
+        <a class="button button-solid" href="/#download">Get Memizer, free</a>
+      </div>
+    </article>
+    <div class="phone"><img src="/assets/screens/search-light.webp" alt="Searching for the word work in Memizer, with matching memes below." width="600" height="1300" loading="lazy" decoding="async"></div>
+  </div>
+
+  <section class="more">
+    <h2>More guides</h2>
+    <div class="grid">
+      <a class="card guide" href="/guides/keep-memes-out-of-gallery.html">
+        <h3>How to keep memes out of your phone&#x27;s gallery</h3>
+        <p>Stop memes burying your real photos.</p>
+      </a>
+      <a class="card guide" href="/guides/save-memes-automatically.html">
+        <h3>Save memes automatically from Downloads and WhatsApp</h3>
+        <p>New downloads join your collection by themselves.</p>
+      </a>
+      <a class="card guide" href="/guides/meme-soundboard-android.html">
+        <h3>Make your own meme soundboard on Android</h3>
+        <p>Your own clips, one tap away.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <a class="brand" href="/" aria-label="Memizer, home">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+    </a>
+    <p class="label">© <span id="year">2026</span> Memizer · <a href="https://github.com/escapebranch" target="_blank" rel="noopener">EscapeBranch</a></p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a class="label" href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
+      <a class="label" href="/guides/">Guides</a>
+      <a class="label" href="/privacy.html">Privacy</a>
+      <a class="label" href="mailto:cvignesh404@gmail.com?subject=Memizer">Contact</a>
+      <a class="label" href="/">Home</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/script.js" defer></script>
+</body>
+</html>

@@ -1,13 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Every page a search engine should know about. Update <lastmod> when a
-     page's content changes. -->
+<!-- Made by tools/build_guides.py. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://memizer.alien501.in/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://memizer.alien501.in/privacy.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://memizer.alien501.in/guides/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://memizer.alien501.in/guides/whatsapp-stickers-from-photos.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://memizer.alien501.in/guides/gif-to-whatsapp-sticker.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://memizer.alien501.in/guides/whatsapp-stickers-with-sound.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://memizer.alien501.in/guides/organize-memes-on-android.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://memizer.alien501.in/guides/keep-memes-out-of-gallery.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://memizer.alien501.in/guides/save-memes-automatically.html</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://memizer.alien501.in/guides/meme-soundboard-android.html</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

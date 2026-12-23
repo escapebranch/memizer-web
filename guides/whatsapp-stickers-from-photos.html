@@ -1,0 +1,202 @@
+<!doctype html>
+<!-- Made by tools/build_guides.py from content/guides/. Edit that instead. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make WhatsApp stickers from your photos and memes</title>
+  <meta name="description" content="Turn pictures and memes on your Android phone into a named WhatsApp sticker pack in a few taps. Free, no account, no watermark, nothing uploaded.">
+  <link rel="canonical" href="https://memizer.alien501.in/guides/whatsapp-stickers-from-photos.html">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Memizer">
+  <meta property="og:title" content="Make WhatsApp stickers from your photos and memes">
+  <meta property="og:description" content="Turn pictures and memes on your Android phone into a named WhatsApp sticker pack in a few taps. Free, no account, no watermark, nothing uploaded.">
+  <meta property="og:url" content="https://memizer.alien501.in/guides/whatsapp-stickers-from-photos.html">
+  <meta property="og:image" content="https://memizer.alien501.in/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preload" href="/assets/fonts/UncutSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+
+  <!-- Applies a saved light/dark choice before the first paint. -->
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to make WhatsApp stickers from your own photos and memes",
+      "description": "Turn pictures and memes on your Android phone into a named WhatsApp sticker pack in a few taps. Free, no account, no watermark, nothing uploaded.",
+      "image": "https://memizer.alien501.in/assets/screens/stickers-dark.webp",
+      "dateModified": "2026-12-23",
+      "datePublished": "2026-12-23",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://memizer.alien501.in/guides/whatsapp-stickers-from-photos.html",
+      "author": {
+        "@type": "Person",
+        "name": "Alien501",
+        "url": "https://github.com/Alien501"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "EscapeBranch",
+        "url": "https://github.com/escapebranch"
+      },
+      "about": {
+        "@id": "https://memizer.alien501.in/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Memizer",
+          "item": "https://memizer.alien501.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://memizer.alien501.in/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Make WhatsApp stickers from your photos and memes",
+          "item": "https://memizer.alien501.in/guides/whatsapp-stickers-from-photos.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 146 100">
+    <rect width="26" height="100"/>
+    <rect x="84" width="26" height="100"/>
+    <polygon points="0,0 26,0 68,100 42,100"/>
+    <polygon points="110,0 84,0 42,100 68,100"/>
+    <rect x="120" y="74" width="26" height="26"/>
+  </symbol>
+</svg>
+
+<header class="bar">
+  <div class="wrap bar-row">
+    <a class="brand" href="/" aria-label="Memizer, home">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="wordmark">Memizer</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="/#features">Features</a>
+      <a href="/#screens">Screens</a>
+      <a href="/#privacy">Privacy</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#faq">FAQ</a>
+      <a href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch between light and dark">Light</button>
+    <a class="button button-solid button-small" href="/#download">Download</a>
+  </div>
+</header>
+
+<main class="page wrap" id="main">
+  <p class="label"><a href="/guides/">Guides</a></p>
+  <h1 class="guide-title">How to make WhatsApp stickers from your own photos and memes</h1>
+
+  <div class="guide-layout">
+    <article class="prose">
+    <p>The best stickers are the ones only your group chat understands. Here is how to turn the pictures on your phone into a proper WhatsApp sticker pack, with a name of its own.</p>
+    <h2>What WhatsApp asks of a sticker pack</h2>
+    <p>WhatsApp is strict, and refuses a whole pack if one sticker breaks a rule:</p>
+    <ul>
+      <li>A pack holds <strong>3 to 30 stickers</strong>.</li>
+      <li>Each sticker is a WebP image of exactly <strong>512 × 512 pixels</strong>.</li>
+      <li>A still sticker may take up <strong>100 KB</strong>, an animated one <strong>500 KB</strong>.</li>
+      <li>A pack is <strong>all still or all animated</strong>, never a mix.</li>
+      <li>One app can offer up to <strong>10 packs</strong>.</li>
+    </ul>
+    <p>You do not have to do any of that by hand. <a href="/">Memizer</a> resizes, converts and compresses each picture on your phone until it fits.</p>
+    <h2>Make a pack, step by step</h2>
+    <ol>
+      <li><a href="/#download">Install Memizer</a> and import your pictures with the <strong>+</strong> button. They can come from your gallery, your files, or any app through <em>Share → Memizer</em>.</li>
+      <li>In the Vault, <strong>press and hold</strong> a picture, then tap the others you want.</li>
+      <li>Open the menu and choose <strong>Make stickers</strong>.</li>
+      <li><strong>Name the pack.</strong> This is the name you will see in WhatsApp.</li>
+      <li>Tap <strong>Add to WhatsApp</strong> and confirm. The pack is now in your sticker tray.</li>
+    </ol>
+    <p>If you keep memes on boards, open a board's menu and choose <em>WhatsApp stickers</em> to start from everything on it.</p>
+    <h2>Changing a pack later</h2>
+    <p>Your packs are listed under <em>Boards → Sticker packs</em>. Open one to rename it, add or remove stickers, or change the emoji a sticker is found under. Save it, and WhatsApp updates its copy.</p>
+    <h2>Tips for stickers that work</h2>
+    <ul>
+      <li><strong>Crop first.</strong> A sticker is small in a chat. A tight crop of a face reads better than a whole scene.</li>
+      <li><strong>Keep text short and large.</strong> Three words beat a paragraph.</li>
+      <li><strong>Check it on dark and light.</strong> Transparent pictures sit directly on the chat background.</li>
+    </ul>
+    <h2>Making just one sticker</h2>
+    <p>WhatsApp only takes packs from other apps, and a pack needs three stickers. If you have one or two, save the pack anyway: Memizer keeps it and tells you how many are missing. For a one-off, WhatsApp can also make a sticker from a photo itself.</p>
+      <div class="actions">
+        <a class="button button-solid" href="/#download">Get Memizer, free</a>
+      </div>
+    </article>
+    <div class="phone"><img src="/assets/screens/stickers-dark.webp" alt="A sticker pack in Memizer: its name, eight stickers and an Add to WhatsApp button." width="600" height="1300" loading="lazy" decoding="async"></div>
+  </div>
+
+  <section class="more">
+    <h2>More guides</h2>
+    <div class="grid">
+      <a class="card guide" href="/guides/gif-to-whatsapp-sticker.html">
+        <h3>GIF or video to animated WhatsApp sticker on Android</h3>
+        <p>Moving stickers from clips you already have.</p>
+      </a>
+      <a class="card guide" href="/guides/whatsapp-stickers-with-sound.html">
+        <h3>How to make WhatsApp stickers with sound</h3>
+        <p>Stickers that play a sound when tapped.</p>
+      </a>
+      <a class="card guide" href="/guides/organize-memes-on-android.html">
+        <h3>How to organize memes on Android</h3>
+        <p>Tags, boards and search, for a collection that got out of hand.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <a class="brand" href="/" aria-label="Memizer, home">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+    </a>
+    <p class="label">© <span id="year">2026</span> Memizer · <a href="https://github.com/escapebranch" target="_blank" rel="noopener">EscapeBranch</a></p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a class="label" href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
+      <a class="label" href="/guides/">Guides</a>
+      <a class="label" href="/privacy.html">Privacy</a>
+      <a class="label" href="mailto:cvignesh404@gmail.com?subject=Memizer">Contact</a>
+      <a class="label" href="/">Home</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/script.js" defer></script>
+</body>
+</html>

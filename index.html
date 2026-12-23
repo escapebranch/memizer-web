@@ -9,8 +9,8 @@
        title under about 60 characters and the description under about 155.
        When the site moves, change every memizer.alien501.in on this page,
        and in privacy.html, 404.html, robots.txt and sitemap.xml. -->
-  <title>Memizer: a private meme vault for Android</title>
-  <meta name="description" content="Memizer keeps your memes out of your gallery. One private vault for photos, videos, GIFs and sounds: tagged, searchable and ready to send. Free for Android.">
+  <title>Memizer: meme organizer and WhatsApp sticker maker</title>
+  <meta name="description" content="Free Android app to organize memes, GIFs and sounds outside your gallery, find them fast, and turn them into WhatsApp stickers, animated or with sound.">
   <link rel="canonical" href="https://memizer.alien501.in/">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="EscapeBranch">
@@ -20,7 +20,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Memizer">
   <meta property="og:title" content="Memizer: your memes, out of your gallery">
-  <meta property="og:description" content="One private vault for photos, videos, GIFs and sounds. Tagged, searchable and ready to send. Free for Android.">
+  <meta property="og:description" content="Organize your memes outside your gallery, and turn them into WhatsApp stickers, animated or with sound. Free for Android.">
   <meta property="og:url" content="https://memizer.alien501.in/">
   <meta property="og:image" content="https://memizer.alien501.in/assets/og.png">
   <meta property="og:image:width" content="1200">
@@ -30,7 +30,7 @@
   <!-- …and X. -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Memizer: your memes, out of your gallery">
-  <meta name="twitter:description" content="One private vault for photos, videos, GIFs and sounds. Tagged, searchable and ready to send. Free for Android.">
+  <meta name="twitter:description" content="Organize your memes outside your gallery, and turn them into WhatsApp stickers, animated or with sound. Free for Android.">
   <meta name="twitter:image" content="https://memizer.alien501.in/assets/og.png">
   <meta name="twitter:image:alt" content="Memizer. Your memes, out of your gallery.">
 
@@ -42,7 +42,7 @@
   <link rel="manifest" href="site.webmanifest">
 
   <!-- ── Fonts and styles ────────────────────────────────────────────── -->
-  <link rel="preload" href="assets/fonts/UncutSans-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/UncutSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 
   <!-- Applies a saved light choice before the first paint (dark is the
@@ -69,7 +69,7 @@
         "@id": "https://memizer.alien501.in/#website",
         "url": "https://memizer.alien501.in/",
         "name": "Memizer",
-        "description": "A private meme vault for Android.",
+        "description": "A meme organizer and WhatsApp sticker maker for Android.",
         "inLanguage": "en"
       },
       {
@@ -77,19 +77,21 @@
         "@id": "https://memizer.alien501.in/#app",
         "name": "Memizer",
         "url": "https://memizer.alien501.in/",
-        "description": "A private meme vault for Android. One library for photos, videos, GIFs and sounds, kept out of your gallery: tagged, searchable and ready to send.",
+        "description": "A free meme organizer and WhatsApp sticker maker for Android. Photos, videos, GIFs and sounds in one private vault outside your gallery: tagged, searchable and ready to send.",
         "image": "https://memizer.alien501.in/assets/icon-512.png",
         "operatingSystem": "Android 7.0 or later",
         "applicationCategory": "MultimediaApplication",
-        "softwareVersion": "1.0.4",
+        "softwareVersion": "1.1.0",
         "downloadUrl": "https://github.com/escapebranch/memizer/releases/latest",
-        "screenshot": "https://memizer.alien501.in/assets/screens/vault-dark.png",
+        "screenshot": "https://memizer.alien501.in/assets/screens/vault-dark.webp",
         "isAccessibleForFree": true,
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "featureList": [
           "One vault for photos, videos, GIFs and sounds",
           "Tags, boards and instant search",
           "Built-in soundboard",
+          "WhatsApp sticker packs: still, animated and with sound",
+          "Automatic import from chosen albums and folders",
           "Sharing to any app, WhatsApp or the clipboard",
           "Automatic backup to a folder you choose",
           "Exact duplicate detection",
@@ -115,6 +117,16 @@
             "@type": "Question",
             "name": "Is Memizer free?",
             "acceptedAnswer": { "@type": "Answer", "text": "Yes. Memizer is free, with no ads, no account and nothing to buy inside it." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I make WhatsApp stickers from my memes?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Select pictures, GIFs or videos, name the pack and add it to WhatsApp. WhatsApp takes packs of 3 to 30 stickers. Stickers can be still or animated, and can have a sound." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it import memes automatically?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Choose albums or folders to watch, such as Download, and new files in them join your vault each time you open Memizer. It does not run in the background." }
           },
           {
             "@type": "Question",
@@ -182,6 +194,7 @@
       <a href="#features">Features</a>
       <a href="#screens">Screens</a>
       <a href="#privacy">Privacy</a>
+      <a href="guides/">Guides</a>
       <a href="#faq">FAQ</a>
       <a href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
     </nav>
@@ -198,9 +211,9 @@
       <p class="chip"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg>For Android</p>
       <h1>Memizer.<span>Your memes,<br>out of your gallery.</span></h1>
       <p class="lede">
-        One private vault for every photo, video, GIF and sound. Tagged,
-        searchable and ready to send, while your camera roll goes back to
-        being yours.
+        The meme organizer for Android. Every photo, video, GIF and sound in
+        one private vault: searchable, ready to send, and a few taps from
+        being a WhatsApp sticker.
       </p>
       <div class="actions">
         <a class="button button-solid" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Download for Android</a>
@@ -217,8 +230,8 @@
     <!-- Real screenshots, drawn from the app by its screenshot generator
          (tool/screenshots in the app's repository). -->
     <div class="hero-phones">
-      <div class="phone"><img src="assets/screens/vault-dark.png" alt="Memizer's Vault in dark mode: a grid of memes with filters for photos, videos and sounds." width="600" height="1300"></div>
-      <div class="phone"><img src="assets/screens/sounds-light.png" alt="Memizer's soundboard in light mode." width="600" height="1300"></div>
+      <div class="phone"><img src="assets/screens/vault-dark.webp" alt="Memizer's Vault in dark mode: a grid of memes with filters for photos, videos and sounds." width="600" height="1300"></div>
+      <div class="phone"><img src="assets/screens/sounds-light.webp" alt="Memizer's meme soundboard in light mode." width="600" height="1300"></div>
     </div>
   </section>
 
@@ -268,6 +281,21 @@
         <p>Share to any app, send to WhatsApp, or copy a picture to the clipboard.</p>
       </article>
       <article class="card">
+        <p class="label">Stickers</p>
+        <h3>WhatsApp sticker maker</h3>
+        <p>Name a pack, fill it with pictures, GIFs or videos, and add it to WhatsApp. Stickers can move, and can play a sound.</p>
+      </article>
+      <article class="card">
+        <p class="label">Watch</p>
+        <h3>Automatic import</h3>
+        <p>Choose albums or folders, like Download. What is new in them joins your vault when you open the app.</p>
+      </article>
+      <article class="card">
+        <p class="label">Share in</p>
+        <h3>From any app</h3>
+        <p>Tap Share in another app and choose Memizer. The meme is saved, ready for a title and tags.</p>
+      </article>
+      <article class="card">
         <p class="label">Titles</p>
         <h3>Reads the caption</h3>
         <p>Fills in a picture's title from the text on it. Recognised on your phone, never uploaded.</p>
@@ -307,31 +335,35 @@
 
     <div class="screens reveal" tabindex="0" role="group" aria-label="Screenshots of Memizer">
       <figure>
-        <div class="phone"><img src="assets/screens/vault-dark.png" alt="The Vault: a grid of memes with filters for photos, videos and sounds." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <div class="phone"><img src="assets/screens/vault-dark.webp" alt="The Vault: a grid of memes with filters for photos, videos and sounds." width="600" height="1300" loading="lazy" decoding="async"></div>
         <figcaption class="label">Vault</figcaption>
       </figure>
       <figure>
-        <div class="phone"><img src="assets/screens/meme-light.png" alt="A meme opened: the picture, its title and tags, and buttons to share, send to WhatsApp or copy." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <div class="phone"><img src="assets/screens/stickers-dark.webp" alt="A WhatsApp sticker pack being made: its name, eight stickers, three of them with sound." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <figcaption class="label">Stickers</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="assets/screens/meme-light.webp" alt="A meme opened: the picture, its title and tags, and buttons to share, send to WhatsApp or copy." width="600" height="1300" loading="lazy" decoding="async"></div>
         <figcaption class="label">One meme</figcaption>
       </figure>
       <figure>
-        <div class="phone"><img src="assets/screens/sounds-dark.png" alt="The Sounds tab: a soundboard of pads, one of them playing." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <div class="phone"><img src="assets/screens/sounds-dark.webp" alt="The Sounds tab: a soundboard of pads, one of them playing." width="600" height="1300" loading="lazy" decoding="async"></div>
         <figcaption class="label">Soundboard</figcaption>
       </figure>
       <figure>
-        <div class="phone"><img src="assets/screens/search-light.png" alt="Search results for the word work." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <div class="phone"><img src="assets/screens/search-light.webp" alt="Search results for the word work." width="600" height="1300" loading="lazy" decoding="async"></div>
         <figcaption class="label">Search</figcaption>
       </figure>
       <figure>
-        <div class="phone"><img src="assets/screens/tags-dark.png" alt="The Tags tab: every tag with the number of memes that carry it." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <div class="phone"><img src="assets/screens/tags-dark.webp" alt="The Tags tab: every tag with the number of memes that carry it." width="600" height="1300" loading="lazy" decoding="async"></div>
         <figcaption class="label">Tags</figcaption>
       </figure>
       <figure>
-        <div class="phone"><img src="assets/screens/boards-light.png" alt="The Boards tab: named collections with their meme counts." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <div class="phone"><img src="assets/screens/boards-light.webp" alt="The Boards tab: named collections with their meme counts." width="600" height="1300" loading="lazy" decoding="async"></div>
         <figcaption class="label">Boards</figcaption>
       </figure>
       <figure>
-        <div class="phone"><img src="assets/screens/settings-dark.png" alt="Settings: appearance, import, backup, storage and updates." width="600" height="1300" loading="lazy" decoding="async"></div>
+        <div class="phone"><img src="assets/screens/settings-dark.webp" alt="Settings: appearance, import, backup, storage and updates." width="600" height="1300" loading="lazy" decoding="async"></div>
         <figcaption class="label">Settings</figcaption>
       </figure>
     </div>
@@ -403,6 +435,40 @@
     <a class="text-link" href="privacy.html">Read the privacy policy</a>
   </section>
 
+  <!-- ── Guides ───────────────────────────────────────────────────────────
+       The pages themselves come from content/guides/; see README.md. -->
+  <section class="section wrap" id="guides">
+    <p class="label eyebrow">Guides</p>
+    <h2>Get more out of your memes.</h2>
+    <div class="grid reveal">
+      <a class="card guide" href="guides/whatsapp-stickers-from-photos.html">
+        <h3>Make WhatsApp stickers from photos</h3>
+        <p>Turn the pictures you already have into a named pack.</p>
+      </a>
+      <a class="card guide" href="guides/gif-to-whatsapp-sticker.html">
+        <h3>GIF or video to animated sticker</h3>
+        <p>Moving stickers from clips you already have.</p>
+      </a>
+      <a class="card guide" href="guides/whatsapp-stickers-with-sound.html">
+        <h3>WhatsApp stickers with sound</h3>
+        <p>Stickers that play a sound when tapped.</p>
+      </a>
+      <a class="card guide" href="guides/organize-memes-on-android.html">
+        <h3>Organize memes on Android</h3>
+        <p>Tags, boards and search, for a collection that got out of hand.</p>
+      </a>
+      <a class="card guide" href="guides/keep-memes-out-of-gallery.html">
+        <h3>Keep memes out of your gallery</h3>
+        <p>Stop memes burying your real photos.</p>
+      </a>
+      <a class="card guide" href="guides/meme-soundboard-android.html">
+        <h3>Make your own meme soundboard</h3>
+        <p>Your own clips, one tap away.</p>
+      </a>
+    </div>
+    <a class="text-link" href="guides/">All guides</a>
+  </section>
+
   <!-- ── Download ──────────────────────────────────────────────────────────
        The links point at the newest GitHub release, whatever its number,
        so they never need editing. RELEASE: change the version shown here,
@@ -416,7 +482,7 @@
       <div class="card download-main">
         <svg class="mark mark-large" aria-hidden="true"><use href="#mark"/></svg>
         <dl class="facts">
-          <div><dt>Version</dt><dd>1.0.4</dd></div>
+          <div><dt>Version</dt><dd>1.1.0</dd></div>
           <div><dt>Requires</dt><dd>Android 7.0+</dd></div>
           <div><dt>Price</dt><dd>Free</dd></div>
         </dl>
@@ -459,6 +525,14 @@
       <details>
         <summary>Is Memizer free?</summary>
         <p>Yes. Memizer is free, with no ads, no account and nothing to buy inside it.</p>
+      </details>
+      <details>
+        <summary>Can I make WhatsApp stickers from my memes?</summary>
+        <p>Yes. Select pictures, GIFs or videos, name the pack and add it to WhatsApp. WhatsApp takes packs of 3 to 30 stickers. Stickers can be still or animated, and can have a sound.</p>
+      </details>
+      <details>
+        <summary>Can it import memes automatically?</summary>
+        <p>Yes. Choose albums or folders to watch, such as Download, and new files in them join your vault each time you open Memizer. It does not run in the background.</p>
       </details>
       <details>
         <summary>Where are my memes stored?</summary>
@@ -542,6 +616,7 @@
       <a class="label" href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
       <a class="label" href="https://github.com/escapebranch/memizer/releases" target="_blank" rel="noopener">Releases</a>
       <a class="label" href="https://github.com/escapebranch/memizer/issues" target="_blank" rel="noopener">Issues</a>
+      <a class="label" href="guides/">Guides</a>
       <a class="label" href="privacy.html">Privacy</a>
       <a class="label" href="mailto:cvignesh404@gmail.com?subject=Memizer">Contact</a>
     </nav>

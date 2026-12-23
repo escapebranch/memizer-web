@@ -1,0 +1,191 @@
+<!doctype html>
+<!-- Made by tools/build_guides.py from content/guides/. Edit that instead. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Save memes automatically from Downloads and WhatsApp</title>
+  <meta name="description" content="Memes come from Reddit, WhatsApp, Instagram and your browser. How to gather them in one searchable place on Android without importing each one by hand.">
+  <link rel="canonical" href="https://memizer.alien501.in/guides/save-memes-automatically.html">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Memizer">
+  <meta property="og:title" content="Save memes automatically from Downloads and WhatsApp">
+  <meta property="og:description" content="Memes come from Reddit, WhatsApp, Instagram and your browser. How to gather them in one searchable place on Android without importing each one by hand.">
+  <meta property="og:url" content="https://memizer.alien501.in/guides/save-memes-automatically.html">
+  <meta property="og:image" content="https://memizer.alien501.in/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preload" href="/assets/fonts/UncutSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+
+  <!-- Applies a saved light/dark choice before the first paint. -->
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to save memes from every app into one place, automatically",
+      "description": "Memes come from Reddit, WhatsApp, Instagram and your browser. How to gather them in one searchable place on Android without importing each one by hand.",
+      "image": "https://memizer.alien501.in/assets/screens/auto-import-light.webp",
+      "dateModified": "2026-12-23",
+      "datePublished": "2026-12-23",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://memizer.alien501.in/guides/save-memes-automatically.html",
+      "author": {
+        "@type": "Person",
+        "name": "Alien501",
+        "url": "https://github.com/Alien501"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "EscapeBranch",
+        "url": "https://github.com/escapebranch"
+      },
+      "about": {
+        "@id": "https://memizer.alien501.in/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Memizer",
+          "item": "https://memizer.alien501.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://memizer.alien501.in/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Save memes automatically from Downloads and WhatsApp",
+          "item": "https://memizer.alien501.in/guides/save-memes-automatically.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 146 100">
+    <rect width="26" height="100"/>
+    <rect x="84" width="26" height="100"/>
+    <polygon points="0,0 26,0 68,100 42,100"/>
+    <polygon points="110,0 84,0 42,100 68,100"/>
+    <rect x="120" y="74" width="26" height="26"/>
+  </symbol>
+</svg>
+
+<header class="bar">
+  <div class="wrap bar-row">
+    <a class="brand" href="/" aria-label="Memizer, home">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="wordmark">Memizer</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="/#features">Features</a>
+      <a href="/#screens">Screens</a>
+      <a href="/#privacy">Privacy</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#faq">FAQ</a>
+      <a href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch between light and dark">Light</button>
+    <a class="button button-solid button-small" href="/#download">Download</a>
+  </div>
+</header>
+
+<main class="page wrap" id="main">
+  <p class="label"><a href="/guides/">Guides</a></p>
+  <h1 class="guide-title">How to save memes from every app into one place, automatically</h1>
+
+  <div class="guide-layout">
+    <article class="prose">
+    <p>A meme from the browser lands in <em>Download</em>. One from a chat lands in <em>WhatsApp Images</em>. Another app makes a folder of its own. By the end of the month your collection is in six places. Memizer can gather it for you.</p>
+    <h2>Turn on auto-import</h2>
+    <ol>
+      <li><a href="/#download">Install Memizer</a> and open <strong>Settings → Auto-import</strong>.</li>
+      <li>Tap <strong>Gallery album</strong> and choose one to watch, such as <em>Download</em> or <em>WhatsApp Images</em>. Android will ask for access to your photos.</li>
+      <li>For sounds, or any other folder, tap <strong>Folder</strong> and pick it.</li>
+    </ol>
+    <p>From then on, whatever is new in those places joins your vault <strong>each time you open Memizer</strong>.</p>
+    <h2>What it does, and does not do</h2>
+    <ul>
+      <li>It takes only <strong>what arrives after you turn it on</strong>. Your existing photos are left alone.</li>
+      <li>It <strong>skips what you already have</strong>, so a meme sent by five friends is saved once.</li>
+      <li>It takes <strong>every</strong> supported file in the folder, not only memes, because it cannot tell a joke from a receipt. Watch folders that are mostly memes, not your camera.</li>
+      <li>It does <strong>not run in the background</strong>. New files are picked up when you open the app.</li>
+    </ul>
+    <h2>Keep or remove the originals</h2>
+    <p>By default the files stay where they are. If you turn on <strong>Remove originals</strong>, each one is deleted from its folder once its copy is safely in the vault. For albums, Android asks you to confirm.</p>
+    <h2>Or send one straight in</h2>
+    <p>In any app, tap <strong>Share</strong> and choose <strong>Memizer</strong>. The meme is saved and opened, ready for a title and tags. It is the quickest way to keep a single good one.</p>
+      <div class="actions">
+        <a class="button button-solid" href="/#download">Get Memizer, free</a>
+      </div>
+    </article>
+    <div class="phone"><img src="/assets/screens/auto-import-light.webp" alt="Auto-import in Memizer, watching the Download and WhatsApp Images albums." width="600" height="1300" loading="lazy" decoding="async"></div>
+  </div>
+
+  <section class="more">
+    <h2>More guides</h2>
+    <div class="grid">
+      <a class="card guide" href="/guides/meme-soundboard-android.html">
+        <h3>Make your own meme soundboard on Android</h3>
+        <p>Your own clips, one tap away.</p>
+      </a>
+      <a class="card guide" href="/guides/whatsapp-stickers-from-photos.html">
+        <h3>Make WhatsApp stickers from your photos and memes</h3>
+        <p>Turn the pictures you already have into a named pack.</p>
+      </a>
+      <a class="card guide" href="/guides/gif-to-whatsapp-sticker.html">
+        <h3>GIF or video to animated WhatsApp sticker on Android</h3>
+        <p>Moving stickers from clips you already have.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <a class="brand" href="/" aria-label="Memizer, home">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+    </a>
+    <p class="label">© <span id="year">2026</span> Memizer · <a href="https://github.com/escapebranch" target="_blank" rel="noopener">EscapeBranch</a></p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a class="label" href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
+      <a class="label" href="/guides/">Guides</a>
+      <a class="label" href="/privacy.html">Privacy</a>
+      <a class="label" href="mailto:cvignesh404@gmail.com?subject=Memizer">Contact</a>
+      <a class="label" href="/">Home</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/script.js" defer></script>
+</body>
+</html>

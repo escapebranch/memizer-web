@@ -19,7 +19,7 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <link rel="preload" href="/assets/fonts/UncutSans-Variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="/assets/fonts/UncutSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 
   <!-- Applies a saved light/dark choice before the first paint. -->
@@ -55,6 +55,7 @@
       <a href="/#features">Features</a>
       <a href="/#screens">Screens</a>
       <a href="/#privacy">Privacy</a>
+      <a href="/guides/">Guides</a>
       <a href="/#faq">FAQ</a>
       <a href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
     </nav>
@@ -69,7 +70,7 @@
 <main class="page wrap" id="main">
   <p class="label">Privacy policy</p>
   <h1>Your memes are yours.</h1>
-  <p class="fine updated">Last updated 22 December 2026 · applies to Memizer 1.0.4 and later</p>
+  <p class="fine updated">Last updated 23 December 2026 · applies to Memizer 1.1.0 and later</p>
 
   <div class="prose">
     <p>
@@ -109,13 +110,22 @@
 
     <h2>Permissions</h2>
     <ul>
-      <li><strong>Photos and videos.</strong> Asked for only if you want imported originals removed from your gallery. Refuse it and Memizer uses the system photo picker instead, which needs no permission.</li>
+      <li><strong>Photos and videos.</strong> Asked for only if you want imported originals removed from your gallery, or albums watched for new memes. Refuse it and Memizer uses the system photo picker instead, which needs no permission; only watching albums is then unavailable.</li>
       <li><strong>Media management</strong> (Android 12 and later, optional). Lets Memizer remove those originals without Android asking each time. You grant it on a system screen and can take it back there.</li>
       <li><strong>Internet.</strong> For the two occasions above.</li>
     </ul>
     <p>
       Memizer deletes an original from your gallery only after its copy is
       safely in the vault, and only for files you chose to import.
+    </p>
+
+    <h2>Automatic import</h2>
+    <p>
+      If you choose albums or folders to watch, Memizer looks into them when
+      you open the app and copies new media into the vault. It looks nowhere
+      else, and it does not run in the background. The files stay where they
+      are unless you turn on removing them. You can stop watching a folder
+      at any time.
     </p>
 
     <h2>Reading text in pictures</h2>
@@ -131,7 +141,7 @@
     </p>
     <p>
       When you add a sticker pack to WhatsApp, WhatsApp reads that pack's
-      stickers from Memizer on your phone. It can read sticker packs you
+      stickers and their sounds from Memizer on your phone. It can read sticker packs you
       made and nothing else in the vault.
     </p>
 
@@ -167,6 +177,7 @@
     <p class="label">© <span id="year">2026</span> Memizer · <a href="https://github.com/escapebranch" target="_blank" rel="noopener">EscapeBranch</a></p>
     <nav class="footer-nav" aria-label="Footer">
       <a class="label" href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
+      <a class="label" href="/guides/">Guides</a>
       <a class="label" href="/privacy.html">Privacy</a>
       <a class="label" href="mailto:cvignesh404@gmail.com?subject=Memizer">Contact</a>
       <a class="label" href="/">Home</a>

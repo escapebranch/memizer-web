@@ -1,0 +1,193 @@
+<!doctype html>
+<!-- Made by tools/build_guides.py from content/guides/. Edit that instead. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to make WhatsApp stickers with sound</title>
+  <meta name="description" content="WhatsApp stickers can now play a sound when tapped. How to add your own audio, or a video&#x27;s sound, to a sticker on Android, and what the other person needs.">
+  <link rel="canonical" href="https://memizer.alien501.in/guides/whatsapp-stickers-with-sound.html">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Memizer">
+  <meta property="og:title" content="How to make WhatsApp stickers with sound">
+  <meta property="og:description" content="WhatsApp stickers can now play a sound when tapped. How to add your own audio, or a video&#x27;s sound, to a sticker on Android, and what the other person needs.">
+  <meta property="og:url" content="https://memizer.alien501.in/guides/whatsapp-stickers-with-sound.html">
+  <meta property="og:image" content="https://memizer.alien501.in/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preload" href="/assets/fonts/UncutSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+
+  <!-- Applies a saved light/dark choice before the first paint. -->
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to make a WhatsApp sticker with sound",
+      "description": "WhatsApp stickers can now play a sound when tapped. How to add your own audio, or a video's sound, to a sticker on Android, and what the other person needs.",
+      "image": "https://memizer.alien501.in/assets/screens/sounds-dark.webp",
+      "dateModified": "2026-12-23",
+      "datePublished": "2026-12-23",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://memizer.alien501.in/guides/whatsapp-stickers-with-sound.html",
+      "author": {
+        "@type": "Person",
+        "name": "Alien501",
+        "url": "https://github.com/Alien501"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "EscapeBranch",
+        "url": "https://github.com/escapebranch"
+      },
+      "about": {
+        "@id": "https://memizer.alien501.in/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Memizer",
+          "item": "https://memizer.alien501.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://memizer.alien501.in/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to make WhatsApp stickers with sound",
+          "item": "https://memizer.alien501.in/guides/whatsapp-stickers-with-sound.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 146 100">
+    <rect width="26" height="100"/>
+    <rect x="84" width="26" height="100"/>
+    <polygon points="0,0 26,0 68,100 42,100"/>
+    <polygon points="110,0 84,0 42,100 68,100"/>
+    <rect x="120" y="74" width="26" height="26"/>
+  </symbol>
+</svg>
+
+<header class="bar">
+  <div class="wrap bar-row">
+    <a class="brand" href="/" aria-label="Memizer, home">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="wordmark">Memizer</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="/#features">Features</a>
+      <a href="/#screens">Screens</a>
+      <a href="/#privacy">Privacy</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#faq">FAQ</a>
+      <a href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch between light and dark">Light</button>
+    <a class="button button-solid button-small" href="/#download">Download</a>
+  </div>
+</header>
+
+<main class="page wrap" id="main">
+  <p class="label"><a href="/guides/">Guides</a></p>
+  <h1 class="guide-title">How to make a WhatsApp sticker with sound</h1>
+
+  <div class="guide-layout">
+    <article class="prose">
+    <p>A sticker that shouts "bruh" when you tap it: WhatsApp supports this now. Here is how it works.</p>
+    <h2>What you need</h2>
+    <ul>
+      <li><strong>WhatsApp for Android 2.26.48.10 or later.</strong> Older versions still accept the pack; the stickers are simply silent there.</li>
+      <li>A sound of up to <strong>ten seconds</strong>. Longer ones are cut to the first ten.</li>
+      <li>A sticker app that supports sounds, such as <a href="/">Memizer</a>.</li>
+    </ul>
+    <h2>Add a sound to a sticker</h2>
+    <ol>
+      <li>Import your sound into Memizer with <strong>+ → Files</strong>, or share it from another app.</li>
+      <li>Select the pictures for your pack and choose <strong>Make stickers</strong>.</li>
+      <li><strong>Tap a sticker</strong>, then <strong>Sound</strong>.</li>
+      <li>Pick a sound from your vault. If the sticker is made from a video, you can choose <strong>Its own</strong> to keep the video's audio.</li>
+      <li>Name the pack and tap <strong>Add to WhatsApp</strong>.</li>
+    </ol>
+    <p>Stickers with and without sound can share a pack, and still pictures can have a sound just as well as animated ones.</p>
+    <h2>How it plays</h2>
+    <p>The sound does not start by itself. It plays when someone <strong>taps the sticker</strong> in the chat, so you will not wake a sleeping group at two in the morning. They will do that themselves.</p>
+    <h2>What happens to the audio</h2>
+    <p>WhatsApp accepts small sound files in particular formats. Memizer converts yours on the phone: to mono, evened out in volume, and well under the 256 KB limit.</p>
+    <p>Only use sounds you made or have the right to use.</p>
+      <div class="actions">
+        <a class="button button-solid" href="/#download">Get Memizer, free</a>
+      </div>
+    </article>
+    <div class="phone"><img src="/assets/screens/sounds-dark.webp" alt="The soundboard in Memizer: a grid of sound clips, one of them playing." width="600" height="1300" loading="lazy" decoding="async"></div>
+  </div>
+
+  <section class="more">
+    <h2>More guides</h2>
+    <div class="grid">
+      <a class="card guide" href="/guides/organize-memes-on-android.html">
+        <h3>How to organize memes on Android</h3>
+        <p>Tags, boards and search, for a collection that got out of hand.</p>
+      </a>
+      <a class="card guide" href="/guides/keep-memes-out-of-gallery.html">
+        <h3>How to keep memes out of your phone&#x27;s gallery</h3>
+        <p>Stop memes burying your real photos.</p>
+      </a>
+      <a class="card guide" href="/guides/save-memes-automatically.html">
+        <h3>Save memes automatically from Downloads and WhatsApp</h3>
+        <p>New downloads join your collection by themselves.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <a class="brand" href="/" aria-label="Memizer, home">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+    </a>
+    <p class="label">© <span id="year">2026</span> Memizer · <a href="https://github.com/escapebranch" target="_blank" rel="noopener">EscapeBranch</a></p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a class="label" href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
+      <a class="label" href="/guides/">Guides</a>
+      <a class="label" href="/privacy.html">Privacy</a>
+      <a class="label" href="mailto:cvignesh404@gmail.com?subject=Memizer">Contact</a>
+      <a class="label" href="/">Home</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/script.js" defer></script>
+</body>
+</html>

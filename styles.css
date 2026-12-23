@@ -12,7 +12,7 @@
 /* Served from this site, so no visitor's address goes to a font service. */
 @font-face {
   font-family: 'Uncut Sans';
-  src: url('assets/fonts/UncutSans-Variable.ttf') format('truetype');
+  src: url('assets/fonts/UncutSans-Variable.woff2') format('woff2');
   font-weight: 300 700;
   font-style: normal;
   font-display: swap;
@@ -513,12 +513,24 @@ body::after {
 .prose { max-width: 42em; margin-top: 48px; }
 .prose h2 { margin: 52px 0 14px; font-size: 26px; letter-spacing: -0.02em; }
 .prose p, .prose li { font-size: 16px; line-height: 1.7; }
-.prose p + p { margin-top: 14px; }
+.prose p + p, .prose ul + p, .prose ol + p { margin-top: 14px; }
 .prose ul { margin: 14px 0 0; padding-left: 20px; }
 .prose li + li { margin-top: 8px; }
 .prose a { color: var(--text); text-decoration-color: var(--border-strong); text-underline-offset: 4px; }
 .prose a:hover { text-decoration-color: var(--text); }
 .prose strong { color: var(--text); font-weight: 600; }
+
+/* ── Guides ───────────────────────────────────────────────────────────── */
+a.guide { display: block; text-decoration: none; }
+.guide h3 { margin-top: 0; }
+.page .guide-title { max-width: 14em; font-size: clamp(34px, 5vw, 56px); line-height: 1.05; }
+/* The text, with a screenshot that stays in view beside it. */
+.guide-layout { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 72px; align-items: start; }
+.guide-layout .phone { position: sticky; top: 100px; margin-top: 48px; }
+.prose ol { margin: 14px 0 0; padding-left: 22px; }
+.prose code { padding: 2px 6px; border-radius: 6px; background: var(--fill-strong); color: var(--text); font: 400 0.9em/1 var(--mono); }
+.more { margin-top: 96px; }
+.more .grid { margin-top: 32px; }
 
 /* ── Reveal ───────────────────────────────────────────────────────────────
    Blocks marked .reveal rise into place as they scroll into view. Only
@@ -542,6 +554,8 @@ body::after {
   .grid, .how { grid-template-columns: repeat(2, 1fr); }
   .facts-list { grid-template-columns: repeat(2, 1fr); }
   .download { grid-template-columns: 1fr; }
+  .guide-layout { grid-template-columns: 1fr; gap: 0; }
+  .guide-layout .phone { position: static; margin: 56px auto 0; }
   .developer { grid-template-columns: auto minmax(0, 1fr); }
   .source { grid-column: 1 / -1; padding: 28px 0 0; border-left: 0; border-top: 1px solid var(--border); }
 }

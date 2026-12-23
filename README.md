@@ -3,8 +3,8 @@
 The website for [Memizer](https://github.com/escapebranch/memizer), a
 private meme vault for Android and an
 [EscapeBranch](https://github.com/escapebranch) project. Live at
-[memizer.alien501.in](https://memizer.alien501.in). Plain HTML, CSS and a few lines of JavaScript: no framework, no
-build step. What is in this folder is what gets served.
+[memizer.alien501.in](https://memizer.alien501.in). Plain HTML, CSS and a few lines of JavaScript: no framework. What
+is in this folder is what gets served; only the guides are generated.
 
 ```
 index.html          the landing page
@@ -14,7 +14,9 @@ styles.css          the theme: EscapeBranch's house style
 script.js           light/dark button, footer year, scroll reveal
 version.json        what the app's "Check for updates" reads
 robots.txt          tells crawlers what to index
-sitemap.xml         the pages to index
+sitemap.xml         the pages to index (made by build_guides.py)
+guides/             how-to pages (made by build_guides.py; do not edit)
+content/guides/     the text of those pages: edit this
 site.webmanifest    name and icons for "Add to home screen"
 assets/
   favicon.svg       browser tab icon
@@ -24,7 +26,8 @@ assets/
   fonts/            Uncut Sans (SIL Open Font License), served from here
   screens/          screenshots of the app
 tools/
-  check.py          checks links, structured data and version numbers
+  build_guides.py   turns content/guides/ into guides/ and sitemap.xml
+  check.py          checks links, structured data, versions and search basics
 ```
 
 ## Preview
@@ -76,22 +79,48 @@ Then run `python3 tools/check.py`.
 they are generated from the app itself (`tool/screenshots` and
 `tool/make_banner.swift` there; its CONTRIBUTING.md explains). After the
 app's look changes, regenerate them there and copy them here:
-`docs/screenshots/*.png` scaled to 600 px wide, and `docs/banner.png` as
+`docs/screenshots/*.png` as 600 px wide WebP
+(`cwebp -q 82 -resize 600 1300 in.png -o out.webp`), and `docs/banner.png` as
 `assets/og.png`.
+
+## Guides
+
+Each file in `content/guides/` is one page: a few `name: value` lines, then
+text in simple Markdown. After changing one, or adding one to `ORDER` in the
+script:
+
+```sh
+python3 tools/build_guides.py
+python3 tools/check.py
+```
+
+Write a guide to answer something people really search for ("gif to whatsapp
+sticker"), answer it fully even for someone who never installs the app, and
+make sure every step matches the app. Thin pages made only to catch a search
+do harm: search engines rank the whole site lower for them.
 
 ## Search and sharing
 
-- Each page has a title, description and canonical address; `index.html`
-  also has Open Graph and X tags for link previews, and structured data
-  (`MobileApplication`, `FAQPage`) for search results.
-- The questions in the visible FAQ and in the structured data must match
-  word for word. `tools/check.py` enforces it.
+- `tools/check.py` holds every page to the basics: its own title (up to 60
+  characters) and description (up to 160), one main heading, a canonical
+  address, alternative text, and a place in the sitemap.
+- The home page carries structured data for the app and the FAQ; each guide
+  for an article and its breadcrumbs. The visible FAQ and the FAQ in the
+  structured data must match word for word.
 - The site's address, `https://memizer.alien501.in`, is written out in the
-  three pages, `robots.txt` and `sitemap.xml`. If the site moves, change
+  pages, `robots.txt` and `tools/build_guides.py`. If the site moves, change
   them all.
-- After the first publish, submit `sitemap.xml` in
-  [Google Search Console](https://search.google.com/search-console) to be
-  indexed sooner.
+
+Things only the site's owner can do, in order of effect:
+
+1. Add the site to [Google Search Console](https://search.google.com/search-console)
+   and [Bing Webmaster Tools](https://www.bing.com/webmasters), and submit
+   `sitemap.xml` in both. Search Console then shows which searches bring
+   people; write the next guide from that list.
+2. Get links from places people already are: the GitHub repository's
+   website field, AlternativeTo, Android app communities, a Play Store or
+   F-Droid listing. New sites rank mostly on these.
+3. Update guides when WhatsApp or the app changes, and their `updated` line.
 
 ## Notes
 

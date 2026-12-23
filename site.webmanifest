@@ -1,7 +1,7 @@
 {
   "name": "Memizer",
   "short_name": "Memizer",
-  "description": "A private meme vault for Android.",
+  "description": "A meme organizer and WhatsApp sticker maker for Android.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#ffffff",

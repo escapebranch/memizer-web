@@ -1,0 +1,192 @@
+<!doctype html>
+<!-- Made by tools/build_guides.py from content/guides/. Edit that instead. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make your own meme soundboard on Android</title>
+  <meta name="description" content="Build a soundboard on Android from your own audio clips: tap to play, search by name, send to WhatsApp or put a sound on a sticker. Free, no ads, works offline.">
+  <link rel="canonical" href="https://memizer.alien501.in/guides/meme-soundboard-android.html">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Memizer">
+  <meta property="og:title" content="Make your own meme soundboard on Android">
+  <meta property="og:description" content="Build a soundboard on Android from your own audio clips: tap to play, search by name, send to WhatsApp or put a sound on a sticker. Free, no ads, works offline.">
+  <meta property="og:url" content="https://memizer.alien501.in/guides/meme-soundboard-android.html">
+  <meta property="og:image" content="https://memizer.alien501.in/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preload" href="/assets/fonts/UncutSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+
+  <!-- Applies a saved light/dark choice before the first paint. -->
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to make a meme soundboard with your own sounds",
+      "description": "Build a soundboard on Android from your own audio clips: tap to play, search by name, send to WhatsApp or put a sound on a sticker. Free, no ads, works offline.",
+      "image": "https://memizer.alien501.in/assets/screens/sounds-light.webp",
+      "dateModified": "2026-12-23",
+      "datePublished": "2026-12-23",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://memizer.alien501.in/guides/meme-soundboard-android.html",
+      "author": {
+        "@type": "Person",
+        "name": "Alien501",
+        "url": "https://github.com/Alien501"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "EscapeBranch",
+        "url": "https://github.com/escapebranch"
+      },
+      "about": {
+        "@id": "https://memizer.alien501.in/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Memizer",
+          "item": "https://memizer.alien501.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://memizer.alien501.in/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Make your own meme soundboard on Android",
+          "item": "https://memizer.alien501.in/guides/meme-soundboard-android.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 146 100">
+    <rect width="26" height="100"/>
+    <rect x="84" width="26" height="100"/>
+    <polygon points="0,0 26,0 68,100 42,100"/>
+    <polygon points="110,0 84,0 42,100 68,100"/>
+    <rect x="120" y="74" width="26" height="26"/>
+  </symbol>
+</svg>
+
+<header class="bar">
+  <div class="wrap bar-row">
+    <a class="brand" href="/" aria-label="Memizer, home">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="wordmark">Memizer</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="/#features">Features</a>
+      <a href="/#screens">Screens</a>
+      <a href="/#privacy">Privacy</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#faq">FAQ</a>
+      <a href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch between light and dark">Light</button>
+    <a class="button button-solid button-small" href="/#download">Download</a>
+  </div>
+</header>
+
+<main class="page wrap" id="main">
+  <p class="label"><a href="/guides/">Guides</a></p>
+  <h1 class="guide-title">How to make a meme soundboard with your own sounds</h1>
+
+  <div class="guide-layout">
+    <article class="prose">
+    <p>Soundboard apps come full of other people's sounds and other people's adverts. If you have the clips you want, you can have a soundboard with nothing else on it.</p>
+    <h2>Build it</h2>
+    <ol>
+      <li><a href="/#download">Install Memizer</a>.</li>
+      <li>Tap <strong>+ → Files</strong> and select your sound clips. MP3, M4A, WAV, OGG, Opus, FLAC and AAC all work.</li>
+      <li>Open the <strong>Sounds</strong> tab. Every clip is a pad: <strong>tap to play, tap again to stop</strong>.</li>
+    </ol>
+    <p>Press and hold a pad to rename it or add tags, and use the search box when there are too many to scan.</p>
+    <h2>Where to get sounds</h2>
+    <ul>
+      <li><strong>Voice notes.</strong> Share one from a chat to Memizer. The best soundboards are made of your friends.</li>
+      <li><strong>Your own recordings</strong>, from the phone's recorder.</li>
+      <li><strong>Clips you have downloaded.</strong> Point <a href="/guides/save-memes-automatically.html">auto-import</a> at the folder and new ones appear by themselves.</li>
+    </ul>
+    <h2>Use them in chats</h2>
+    <ul>
+      <li><strong>Send</strong> a clip to WhatsApp or any other app from its page.</li>
+      <li><strong>Put it on a sticker</strong>, so that it plays when tapped. See <a href="/guides/whatsapp-stickers-with-sound.html">WhatsApp stickers with sound</a>.</li>
+    </ul>
+    <p>It all works offline, since the sounds are on your phone.</p>
+      <div class="actions">
+        <a class="button button-solid" href="/#download">Get Memizer, free</a>
+      </div>
+    </article>
+    <div class="phone"><img src="/assets/screens/sounds-light.webp" alt="A soundboard of nine pads in Memizer, with one playing." width="600" height="1300" loading="lazy" decoding="async"></div>
+  </div>
+
+  <section class="more">
+    <h2>More guides</h2>
+    <div class="grid">
+      <a class="card guide" href="/guides/whatsapp-stickers-from-photos.html">
+        <h3>Make WhatsApp stickers from your photos and memes</h3>
+        <p>Turn the pictures you already have into a named pack.</p>
+      </a>
+      <a class="card guide" href="/guides/gif-to-whatsapp-sticker.html">
+        <h3>GIF or video to animated WhatsApp sticker on Android</h3>
+        <p>Moving stickers from clips you already have.</p>
+      </a>
+      <a class="card guide" href="/guides/whatsapp-stickers-with-sound.html">
+        <h3>How to make WhatsApp stickers with sound</h3>
+        <p>Stickers that play a sound when tapped.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <a class="brand" href="/" aria-label="Memizer, home">
+      <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+    </a>
+    <p class="label">© <span id="year">2026</span> Memizer · <a href="https://github.com/escapebranch" target="_blank" rel="noopener">EscapeBranch</a></p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a class="label" href="https://github.com/escapebranch/memizer" target="_blank" rel="noopener">GitHub</a>
+      <a class="label" href="/guides/">Guides</a>
+      <a class="label" href="/privacy.html">Privacy</a>
+      <a class="label" href="mailto:cvignesh404@gmail.com?subject=Memizer">Contact</a>
+      <a class="label" href="/">Home</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/script.js" defer></script>
+</body>
+</html>
